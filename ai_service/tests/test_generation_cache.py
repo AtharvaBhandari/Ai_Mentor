@@ -344,6 +344,7 @@ def test_old_revision_cache_entry_expires_normally(monkeypatch):
     assert generate(req)["cached"] is True
     assert api.get_job_status(old_job_id)["status"] == "ready"
 
+
 def test_concurrent_identical_requests_share_one_job():
     req = make_request()
     request_count = 8
