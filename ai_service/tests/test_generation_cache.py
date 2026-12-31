@@ -36,7 +36,6 @@ if str(backend_dir) not in sys.path:
     sys.path.insert(0, str(backend_dir))
 from cachetools import TTLCache
 from backend import config
-from backend.api.v1.endpoints import lessons as lessons_endpoint
 from backend.services import job_tracker
 from backend.services.job_tracker import active_jobs
 
